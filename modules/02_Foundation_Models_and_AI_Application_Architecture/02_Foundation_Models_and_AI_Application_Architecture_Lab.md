@@ -1,5 +1,7 @@
 # Module 02: Foundation Models and AI Application Architecture — Laboratory
 
+Last updated: 2026-12-04
+
 > **Status:** Ready for Students — revised opening structure approved by the instructor on 2026-09-22
 
 ## Goal
@@ -47,15 +49,20 @@ The mandatory path does not require purchasing model API access. A no-cost stude
 
 The student begins with the completed Laboratory 01 fork and external vault. The vault contains `README.md` and `sources/module-01-ai-engineering-foundations.md`; it does not yet contain `concepts/structured-output.md`. The Laboratory 01 proposal, decision, and accepted boundary remain unchanged and stay outside the Laboratory 02 digest chain.
 
-Before the first Laboratory 02 command, synchronize the published course state and create a personal branch so upstream-owned files stay current and laboratory work stays on the student branch:
+### Personal branch
 
-```powershell
+Start from `main`, synchronized with the course repository. Replace `STUDENT-ID` with your identifier. Create the branch only from a clean working tree. If `lab02/STUDENT-ID` already exists, do not recreate it: run `git switch lab02/STUDENT-ID` and check its name.
+
+```text
 git switch main
 git fetch upstream
 git merge upstream/main
 git push origin main
-git switch -c lab02/<student-id>
+git switch -c lab02/STUDENT-ID
+git branch --show-current
 ```
+
+Run the commands one at a time. Stop if a command fails. Continue only if `git branch --show-current` shows `lab02/STUDENT-ID`.
 
 A student who has not yet published Laboratory 01 should first complete and push that work; the synchronization above must not discard unpublished work.
 
@@ -82,7 +89,7 @@ reports/lab02/
   semantic-review.yaml
   verification-report.json
   submission/
-    REPORT.md                 (generated Teams copy with embedded images)
+    REPORT.md                 (generated ignored Teams copy; not committed)
   revisions/                  (only when a human revision is used)
   reviews/                    (only when a candidate is rejected)
   runs/<run-id>/
@@ -200,7 +207,7 @@ uv run learning-project lab02 run-openrouter --report-dir reports/lab02 --run-id
 unset OPENROUTER_API_KEY
 ```
 
-`run-openrouter` uses the pinned free profile `nex-agi/nex-n2.5-mini:free`, reads the key only from `OPENROUTER_API_KEY`, enforces a 120-second overall deadline, and records `adapter: openai-compatible`. The key never appears in arguments, run metadata, or submitted evidence. Free model availability may change; if the profile is no longer available, report the limitation and use AGY.
+`run-openrouter` uses the OpenRouter free router profile `openrouter/free`, which selects an available free provider supporting the requested structured-output parameters. It reads the key only from `OPENROUTER_API_KEY`, enforces a 120-second overall deadline, and records `adapter: openai-compatible`. The key never appears in arguments, run metadata, or submitted evidence. If OpenRouter reports an HTTP error, preserve the displayed status and message in the report and use AGY or an additional run only when the profile becomes available.
 
 **Expected result:** `reports/lab02/runs/live-primary-01/raw-response.txt` contains exactly one JSON candidate and `run-metadata.json` records the live adapter and the model actually used. `git status` does not show the key, and no key value appears in any artifact.
 
@@ -399,7 +406,7 @@ A full restart after a successful apply is not a reuse of `live-primary-01`. It 
 
 `lab02 verify` requires the six approved PNG files under `reports/lab02/screenshots/` and those exact filenames inside `REPORT.md`. Write the report and save screenshots `01`–`05` before running the verifier. Screenshot `06` is captured in Step 12 beside a passing result.
 
-Complete the source report copied in Step 2. Write every section in Ukrainian, in the student's own words. Keep every supplied heading and enter the fork URL and personal branch name in the identity section. Leave the evidence commit hash blank until Step 12 creates that commit. Keep the six supplied relative Markdown image paths and short captions that include each exact filename, including `06-final-result.png`. Do not embed `data:` URIs in this source report. Explain:
+Complete the source report copied in Step 2. Write every section in Ukrainian and in a formal technical style. Use third-person or impersonal constructions; do not use first-person narration such as `я`, `ми`, `мною`, `нами`, `мій`, or `наш`. Keep every supplied heading and enter the fork URL and personal branch name in the identity section. Leave the evidence commit hash blank until Step 12 creates that commit. Keep the six supplied relative Markdown image paths and short captions that include each exact filename, including `06-final-result.png`. Do not embed `data:` URIs in this source report. Explain:
 
 - which adapter and model were used for each live run, and whether the comparison is `same-model-variability` or `fallback-portability` and why; classification follows the recorded adapter and model metadata, not whether the responses differ;
 - one concrete difference between the two candidates if one exists, or an explicit statement that no difference was observed; identical correct live responses satisfy this requirement and do not prove that the model is deterministic; an observed difference under the same adapter and model does not by itself prove that sampling was the sole cause; do not spend another generation only to force a difference;
@@ -450,18 +457,19 @@ uv run learning-project lab02 verify --vault "$vault" --report-dir reports/lab02
 uv run learning-project prepare-report .\reports\lab02\REPORT.md
 ```
 
-`prepare-report` runs only after that final pass. It leaves the source report and PNG files unchanged and writes `reports/lab02/submission/REPORT.md` with the six images embedded. Open the generated file and confirm that all six figures render. The source report must still contain six relative `screenshots/...` image links and no `data:` URI; the generated copy must contain six `data:image/` entries and no local screenshot dependency.
+`prepare-report` runs only after that final pass. It leaves the source report and PNG files unchanged and writes the ignored `reports/lab02/submission/REPORT.md` with the six images embedded. Open the generated file and confirm that all six figures render. The source report must still contain six relative `screenshots/...` image links and no `data:` URI; the generated copy must contain six `data:image/` entries and no local screenshot dependency. The generated copy is attached to Microsoft Teams only and is not committed or viewed through GitHub.
 
-Commit only the report identity update, the regenerated verification report, and the generated Teams copy, then push the branch to the fork:
+Commit only the report identity update and regenerated verification report, then push the branch to the fork. The `git rm --cached` transition keeps an already tracked copy on disk while removing it from Git; for a new untracked copy it is a no-op:
 
 ```powershell
-git add reports/lab02/REPORT.md reports/lab02/verification-report.json reports/lab02/submission/REPORT.md
+git rm --cached --ignore-unmatch reports/lab02/submission/REPORT.md
+git add reports/lab02/REPORT.md reports/lab02/verification-report.json
 git commit -m "docs(lab02): package report for submission"
 git push -u origin HEAD
 git status --short
 ```
 
-The source report, `verification-report.json`, and generated submission report in this packaging commit now describe the same report content. Identity lives only in the report, not in the Teams assignment text field.
+The source report and `verification-report.json` in this packaging commit describe the same report content. The generated submission report is derived from that source, remains ignored outside the commit, and is attached directly to Teams. Identity lives only in the report, not in the Teams assignment text field.
 
 Do not re-run `lab02 verify` against the working tree after the packaging commit: the command rewrites `verification-report.json` with a new timestamp and would dirty the submission. To read back the submitted evidence, copy the report directory and verify the copy against the original external vault:
 
@@ -479,7 +487,7 @@ uv run learning-project lab02 verify --vault "$vault" --report-dir "$check_dir"
 
 Do not amend or reset either commit to chase a rewritten timestamp.
 
-**Expected result:** the working tree is clean, the branch exists in the fork, the report identifies the immutable evidence commit, and the later packaging commit contains the source report, verification result, and self-contained Teams report without credentials, upstream-owned edits, or vault content.
+**Expected result:** the working tree is clean despite the local ignored Teams copy, the branch exists in the fork, the report identifies the immutable evidence commit, and the later packaging commit contains the source report and verification result without credentials, upstream-owned edits, vault content, or the self-contained Teams report.
 
 ## Cleanup and rollback
 
@@ -512,9 +520,22 @@ The self-study sequence is ready for the scheduled demonstration only when all o
 - the accepted concept and exactly one operation record exist, and a repeated apply refuses with an unchanged concept digest;
 - `verification-report.json` reports `status: passed` and the command exits `0`;
 - the six screenshots are present with the approved filenames and are referenced from `REPORT.md`;
-- `reports/lab02/submission/REPORT.md` contains the same report with all six images embedded;
+- the ignored local `reports/lab02/submission/REPORT.md` contains the same report with all six images embedded and is absent from Git;
 - committed paths are under `training-project/reports/` and `training-project/student/` only;
 - the submitted evidence contains no credentials, tokens, payment-card data, or complete vault content.
+
+### GitHub branch check before submission
+
+After the push described above, check the branch in your fork before submitting in Teams. Replace `STUDENT-ID` with your identifier. Run the commands in order. The first two must show your fork as `origin` for fetch and push and `lab02/STUDENT-ID` as the current branch.
+
+```text
+git remote -v
+git branch --show-current
+git rev-parse HEAD
+git ls-remote --exit-code origin refs/heads/lab02/STUDENT-ID
+```
+
+The last command must return the same hash as local `HEAD`. In this lab the branch tip is the packaging commit, while the report identifies the earlier verified evidence commit. If the branch is missing, a command fails, or the hashes differ, resolve the discrepancy before submitting. Do not force-push.
 
 ## Submission artifacts
 
@@ -525,7 +546,7 @@ Follow the course laboratory standing rules in [`LABORATORY_STANDING_RULES.md`](
 - `reports/lab02/live-comparison.json`;
 - `reports/lab02/semantic-review.yaml`.
 
-Do not attach the six PNG files separately; they are embedded in the Teams copy and remain individually reviewable in the fork. The fork URL, branch name, and complete evidence-commit hash live only in the report identity section, not in the Teams assignment text field. Detailed run evidence remains reviewable in that immutable evidence commit; the later packaging commit contains the finalized report files. The external vault, authentication state, payment-card data, unfiltered logs, and a PDF duplicate of `REPORT.md` are excluded.
+Do not attach the six PNG files separately; they are embedded in the Teams copy and remain individually reviewable through the source report in the fork. The fork URL, branch name, and complete evidence-commit hash live only in the report identity section, not in the Teams assignment text field. Detailed run evidence remains reviewable in that immutable evidence commit; the later packaging commit contains the finalized source report and verification result, not the ignored Teams copy. The external vault, authentication state, payment-card data, unfiltered logs, and a PDF duplicate of `REPORT.md` are excluded.
 
 ## Control questions
 
