@@ -1,0 +1,7 @@
+{
+  "engineering_team": "dolbiiev",
+  "decision": "adopt with graph expansion",
+  "rationale": "On the two development cases, 'with graph expansion' achieved a 2/2 (1.0) rubric pass rate without blocking failures or budget/effort/token limit violations, whereas 'without graph expansion' passed 1/2 (0.5) due to missing F-2 on EC-06-1-v1.",
+  "teaching_prediction_comparison": "Graph expansion was expected to help when initial evidence missed the second-hop prerequisite fragment F-2 within the 250-character budget, which matched EC-06-1-v1; on EC-06-2-v1 both configurations already received F-1 and F-2 and passed.",
+  "graph_preparation_trade_off": "Compiling and reviewing the graph requires explicit human mention/relation review and strict budget/provenance checks before expansion, trading upfront curation effort for bounded two-hop prerequisite coverage without modifying canonical collection state."
+}
