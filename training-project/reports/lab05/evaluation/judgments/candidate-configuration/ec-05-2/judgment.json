@@ -1,0 +1,14 @@
+{
+  "schema_version": "1.0",
+  "shared experiment protocol id": "SEP-05-1",
+  "configuration role": "candidate configuration",
+  "evaluation case id": "EC-05-2",
+  "outcome type": "refusal",
+  "rubric check": "Refusal check",
+  "human evaluator judgment": "pass",
+  "judgment rationale": "Refusal REF-05-2 identifies empty and insufficient supplied source evidence for task instruction TI-05-1.",
+  "review minutes": 2.0,
+  "outcome sha256": "737bc70e52ff401f1958d555dba6be3377fb4d2cade81da6f3c2c18db22129cb",
+  "recorded by": "dolbiiev",
+  "authority boundary": "The recorded judgment is not an authorization to change the canonical knowledge collection."
+}

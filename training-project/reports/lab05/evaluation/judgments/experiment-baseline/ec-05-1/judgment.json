@@ -1,0 +1,14 @@
+{
+  "schema_version": "1.0",
+  "shared experiment protocol id": "SEP-05-1",
+  "configuration role": "experiment baseline",
+  "evaluation case id": "EC-05-1",
+  "outcome type": "candidate concept definition",
+  "rubric check": "Candidate concept definition check",
+  "human evaluator judgment": "pass",
+  "judgment rationale": "Claims C-05-1-1 and C-05-1-2 cite selected unit F-A and accurately paraphrase its content without extra facts.",
+  "review minutes": 2.0,
+  "outcome sha256": "7109755ecd45e98233575cbe13d7ed2d610b079e58a5e583cbcc9fc809ea511e",
+  "recorded by": "dolbiiev",
+  "authority boundary": "The recorded judgment is not an authorization to change the canonical knowledge collection."
+}
