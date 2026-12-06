@@ -1,0 +1,15 @@
+{
+  "schema_version": "lab06-decision-v1",
+  "protocol_digest": "a5869d8bb30d7b604ab50db5c54bb2697368c6bd215097202d2ef44e7d6be6ef",
+  "judgments_digest": "1bb1d12becc4bafcf9f58a7daff92ecdc480cf1389460c5ba131ff3e3843ee92",
+  "assessment_digest": "1f7c3ad3752df2cddd90b705340924a626cb8fef54d5032c2b108c85ad90fc98",
+  "engineering_decision": {
+    "engineering_team": "dolbiiev",
+    "decision": "adopt with graph expansion",
+    "rationale": "On the two development cases, 'with graph expansion' achieved a 2/2 (1.0) rubric pass rate without blocking failures or budget/effort/token limit violations, whereas 'without graph expansion' passed 1/2 (0.5) due to missing F-2 on EC-06-1-v1.",
+    "teaching_prediction_comparison": "Graph expansion was expected to help when initial evidence missed the second-hop prerequisite fragment F-2 within the 250-character budget, which matched EC-06-1-v1; on EC-06-2-v1 both configurations already received F-1 and F-2 and passed.",
+    "graph_preparation_trade_off": "Compiling and reviewing the graph requires explicit human mention/relation review and strict budget/provenance checks before expansion, trading upfront curation effort for bounded two-hop prerequisite coverage without modifying canonical collection state."
+  },
+  "scope": "These exposed development cases only; no deployment or population-wide claim.",
+  "authority_boundary": "Records the engineering team decision for these development cases only; no deployment approval or accepted-state write."
+}
