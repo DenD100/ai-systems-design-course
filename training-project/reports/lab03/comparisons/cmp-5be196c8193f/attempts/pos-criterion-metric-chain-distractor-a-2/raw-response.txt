@@ -1,0 +1,4 @@
+{
+  "case_id": "criterion-metric-chain-distractor",
+  "proposed_text": "In evaluation design, a criterion specifies the quality attribute or condition that the system must meet, while a metric provides a quantifiable measure whose value can be directly compared to that criterion to determine whether the attribute is satisfied; the metric thus operationalizes the abstract requirement of the criterion, allowing objective assessment of whether the system fulfills the desired quality."
+}

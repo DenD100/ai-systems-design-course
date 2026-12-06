@@ -1,0 +1,9 @@
+{
+  "position_id": "pos-criterion-metric-chain-plain-b-2",
+  "adapter": "openrouter",
+  "model_id": "openrouter/free",
+  "started_at": "2026-12-06T17:23:48.914211+00:00",
+  "finished_at": "2026-12-06T17:23:57.107211+00:00",
+  "recorded_by": "dolbiiev",
+  "observed_model": "nvidia/nemotron-3-ultra-550b-a55b:free"
+}

@@ -1,0 +1,1 @@
+{"case_id":"criterion-metric-chain-ambiguous-acceptance","proposed_text":"The acceptance condition does not identify a single measurement; because the note records two checked values for the same run and does not say which one the bound applies to, it could refer to either checked value."}

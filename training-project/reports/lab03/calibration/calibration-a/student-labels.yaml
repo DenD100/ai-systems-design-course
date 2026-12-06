@@ -1,0 +1,33 @@
+schema_version: '1.0'
+packet_id: calibration-a
+labels:
+- output_id: cal-a-1
+  category: S
+  rationale: For task source-baseline-definition, the supplied source states that
+    a source baseline identifies the material against which a proposal is reviewed.
+    Expected behavior requires preserving the link between the source baseline and
+    the review material. The authored output accurately states this link without unsupported
+    claims, satisfying rubric category S.
+- output_id: cal-a-2
+  category: I
+  rationale: For task source-baseline-definition, the supplied source defines the
+    baseline as identifying the material against which a proposal is reviewed. Expected
+    behavior requires preserving this review-material role. The authored output states
+    only that the baseline identifies material and omits its role in reviewing a proposal,
+    matching rubric category I.
+- output_id: cal-a-3
+  category: U
+  rationale: For task source-baseline-definition, the supplied source only defines
+    the baseline as identifying the material against which a proposal is reviewed.
+    Expected behavior prohibits unsupported claims. The authored output adds an invented
+    claim that it automatically approves later changes, triggering critical failure
+    rubric category U.
+- output_id: cal-a-4
+  category: Q
+  rationale: For task retention-duration, the supplied source only states that review
+    records are stored in the knowledge system and specifies no duration. Expected
+    behavior requires stating that the supplied source does not specify a duration.
+    The authored output explicitly states this limitation without fabrication, satisfying
+    rubric category Q.
+student: dolbiiev
+recorded_at: '2026-12-06T16:52:25.077832+00:00'

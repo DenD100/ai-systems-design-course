@@ -1,0 +1,1 @@
+{"case_id": "dev-approval-authority-absent", "proposed_text": "The supplied source does not specify who is permitted to approve a proposal; it states only that the review record stores the reviewer's identity and decision."}

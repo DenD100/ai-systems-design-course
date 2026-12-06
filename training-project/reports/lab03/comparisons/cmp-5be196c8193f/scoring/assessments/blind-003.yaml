@@ -1,0 +1,9 @@
+schema_version: '1.0'
+blind_id: blind-003
+category: S
+source_pointer: A criterion states the quality property the system must satisfy. A metric is a defined
+  measurement whose values can be compared against the criterion to judge whether that property holds.
+rationale: The proposed text preserves the full relation between criterion, metric, and comparison against
+  the criterion without unsupported additions, satisfying rubric category S.
+assessed_by: dolbiiev
+recorded_at: '2026-12-06T17:29:37.320665+00:00'

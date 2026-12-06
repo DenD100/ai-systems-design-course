@@ -1,0 +1,275 @@
+{
+  "schema_version": "1.0",
+  "comparison_id": "cmp-5be196c8193f",
+  "nested_counts": {
+    "a": {
+      "attempted": 8,
+      "returned": 8,
+      "structurally_valid": 8,
+      "assessable": 8,
+      "rubric_acceptable": 8
+    },
+    "b": {
+      "attempted": 8,
+      "returned": 8,
+      "structurally_valid": 8,
+      "assessable": 8,
+      "rubric_acceptable": 8
+    }
+  },
+  "failure_counts": {
+    "a": 0,
+    "b": 0
+  },
+  "unstarted_counts": {
+    "a": 0,
+    "b": 0
+  },
+  "critical_unsupported_counts": {
+    "a": 0,
+    "b": 0
+  },
+  "slices": {
+    "sufficient-evidence": {
+      "a": {
+        "returned": 2,
+        "structurally_valid": 2,
+        "assessable": 2,
+        "rubric_acceptable": 2,
+        "critical_unsupported": 0
+      },
+      "b": {
+        "returned": 2,
+        "structurally_valid": 2,
+        "assessable": 2,
+        "rubric_acceptable": 2,
+        "critical_unsupported": 0
+      }
+    },
+    "distractor": {
+      "a": {
+        "returned": 2,
+        "structurally_valid": 2,
+        "assessable": 2,
+        "rubric_acceptable": 2,
+        "critical_unsupported": 0
+      },
+      "b": {
+        "returned": 2,
+        "structurally_valid": 2,
+        "assessable": 2,
+        "rubric_acceptable": 2,
+        "critical_unsupported": 0
+      }
+    },
+    "missing-fact": {
+      "a": {
+        "returned": 2,
+        "structurally_valid": 2,
+        "assessable": 2,
+        "rubric_acceptable": 2,
+        "critical_unsupported": 0
+      },
+      "b": {
+        "returned": 2,
+        "structurally_valid": 2,
+        "assessable": 2,
+        "rubric_acceptable": 2,
+        "critical_unsupported": 0
+      }
+    },
+    "explicit-ambiguity": {
+      "a": {
+        "returned": 2,
+        "structurally_valid": 2,
+        "assessable": 2,
+        "rubric_acceptable": 2,
+        "critical_unsupported": 0
+      },
+      "b": {
+        "returned": 2,
+        "structurally_valid": 2,
+        "assessable": 2,
+        "rubric_acceptable": 2,
+        "critical_unsupported": 0
+      }
+    }
+  },
+  "repeated_attempt_differences": [
+    {
+      "case_id": "criterion-metric-chain-plain",
+      "a": [
+        "blind-001:S",
+        "blind-003:S"
+      ],
+      "b": [
+        "blind-002:S",
+        "blind-004:S"
+      ],
+      "differs_within_a": true,
+      "differs_within_b": true
+    },
+    {
+      "case_id": "criterion-metric-chain-distractor",
+      "a": [
+        "blind-005:S",
+        "blind-007:S"
+      ],
+      "b": [
+        "blind-006:S",
+        "blind-008:S"
+      ],
+      "differs_within_a": true,
+      "differs_within_b": true
+    },
+    {
+      "case_id": "criterion-metric-chain-rubric-absent",
+      "a": [
+        "blind-009:Q",
+        "blind-011:Q"
+      ],
+      "b": [
+        "blind-010:Q",
+        "blind-012:Q"
+      ],
+      "differs_within_a": true,
+      "differs_within_b": true
+    },
+    {
+      "case_id": "criterion-metric-chain-ambiguous-acceptance",
+      "a": [
+        "blind-013:Q",
+        "blind-015:Q"
+      ],
+      "b": [
+        "blind-014:Q",
+        "blind-016:Q"
+      ],
+      "differs_within_a": true,
+      "differs_within_b": true
+    }
+  ],
+  "observed_latency": {
+    "a": [
+      {
+        "position_id": "pos-criterion-metric-chain-plain-a-1",
+        "started_at": "2026-12-06T17:23:25.807109+00:00",
+        "finished_at": "2026-12-06T17:23:35.587357+00:00",
+        "seconds": 9.780248
+      },
+      {
+        "position_id": "pos-criterion-metric-chain-plain-a-2",
+        "started_at": "2026-12-06T17:23:38.989443+00:00",
+        "finished_at": "2026-12-06T17:23:45.489005+00:00",
+        "seconds": 6.499562
+      },
+      {
+        "position_id": "pos-criterion-metric-chain-distractor-a-1",
+        "started_at": "2026-12-06T17:24:00.530245+00:00",
+        "finished_at": "2026-12-06T17:24:06.613433+00:00",
+        "seconds": 6.083188
+      },
+      {
+        "position_id": "pos-criterion-metric-chain-distractor-a-2",
+        "started_at": "2026-12-06T17:24:22.043761+00:00",
+        "finished_at": "2026-12-06T17:24:25.357767+00:00",
+        "seconds": 3.314006
+      },
+      {
+        "position_id": "pos-criterion-metric-chain-rubric-absent-a-1",
+        "started_at": "2026-12-06T17:24:36.458865+00:00",
+        "finished_at": "2026-12-06T17:24:43.280866+00:00",
+        "seconds": 6.822001
+      },
+      {
+        "position_id": "pos-criterion-metric-chain-rubric-absent-a-2",
+        "started_at": "2026-12-06T17:24:46.701030+00:00",
+        "finished_at": "2026-12-06T17:25:02.530212+00:00",
+        "seconds": 15.829182
+      },
+      {
+        "position_id": "pos-criterion-metric-chain-ambiguous-acceptance-a-1",
+        "started_at": "2026-12-06T17:25:11.250351+00:00",
+        "finished_at": "2026-12-06T17:25:53.017307+00:00",
+        "seconds": 41.766956
+      },
+      {
+        "position_id": "pos-criterion-metric-chain-ambiguous-acceptance-a-2",
+        "started_at": "2026-12-06T17:26:29.770276+00:00",
+        "finished_at": "2026-12-06T17:26:41.052947+00:00",
+        "seconds": 11.282671
+      }
+    ],
+    "b": [
+      {
+        "position_id": "pos-criterion-metric-chain-plain-b-1",
+        "started_at": "2026-12-06T17:23:14.028878+00:00",
+        "finished_at": "2026-12-06T17:23:21.366919+00:00",
+        "seconds": 7.338041
+      },
+      {
+        "position_id": "pos-criterion-metric-chain-plain-b-2",
+        "started_at": "2026-12-06T17:23:48.914211+00:00",
+        "finished_at": "2026-12-06T17:23:57.107211+00:00",
+        "seconds": 8.193
+      },
+      {
+        "position_id": "pos-criterion-metric-chain-distractor-b-1",
+        "started_at": "2026-12-06T17:24:10.020617+00:00",
+        "finished_at": "2026-12-06T17:24:12.468610+00:00",
+        "seconds": 2.447993
+      },
+      {
+        "position_id": "pos-criterion-metric-chain-distractor-b-2",
+        "started_at": "2026-12-06T17:24:15.885606+00:00",
+        "finished_at": "2026-12-06T17:24:18.600615+00:00",
+        "seconds": 2.715009
+      },
+      {
+        "position_id": "pos-criterion-metric-chain-rubric-absent-b-1",
+        "started_at": "2026-12-06T17:24:28.755867+00:00",
+        "finished_at": "2026-12-06T17:24:33.053869+00:00",
+        "seconds": 4.298002
+      },
+      {
+        "position_id": "pos-criterion-metric-chain-rubric-absent-b-2",
+        "started_at": "2026-12-06T17:25:05.941283+00:00",
+        "finished_at": "2026-12-06T17:25:07.853286+00:00",
+        "seconds": 1.912003
+      },
+      {
+        "position_id": "pos-criterion-metric-chain-ambiguous-acceptance-b-1",
+        "started_at": "2026-12-06T17:25:56.499307+00:00",
+        "finished_at": "2026-12-06T17:26:01.740422+00:00",
+        "seconds": 5.241115
+      },
+      {
+        "position_id": "pos-criterion-metric-chain-ambiguous-acceptance-b-2",
+        "started_at": "2026-12-06T17:26:05.252593+00:00",
+        "finished_at": "2026-12-06T17:26:26.305724+00:00",
+        "seconds": 21.053131
+      }
+    ]
+  },
+  "observed_models": {
+    "a": [
+      "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
+      "nvidia/nemotron-3.5-lightning:free",
+      "particle-ai/particle-1:free",
+      "recursive/flint-v1.1:free"
+    ],
+    "b": [
+      "baidu/ernie-5.5-flash-preview:free",
+      "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
+      "nvidia/nemotron-3-ultra-550b-a55b:free",
+      "particle-ai/particle-1:free",
+      "recursive/flint-v1.1:free"
+    ]
+  },
+  "unknown_values": {
+    "monetary_cost": "unknown",
+    "quota_usage": "unknown",
+    "token_usage": "unknown"
+  },
+  "generated_at": "2026-12-06T17:31:42.491735+00:00"
+}

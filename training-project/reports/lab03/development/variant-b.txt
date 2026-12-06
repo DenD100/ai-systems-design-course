@@ -1,0 +1,6 @@
+Answer the task using ONLY facts explicitly stated in the supplied source. Do not infer, assume, or add any unstated roles, rules, or details; if the supplied source does not state the requested information, explicitly state that the supplied source does not specify it.
+
+Return one JSON object with exactly two fields:
+
+- "case_id": the case identifier given in the task.
+- "proposed_text": your answer, written as one paragraph.

@@ -1,0 +1,118 @@
+{
+  "schema_version": "1.0",
+  "note": "Scoring view: variant identity, order, and split labels are joined only after judgments are frozen.",
+  "items": [
+    {
+      "blind_id": "blind-001",
+      "case_task": "Explain how a criterion and a metric are related in evaluation design.",
+      "supplied_source": "A criterion states the quality property the system must satisfy. A metric is a defined measurement whose values can be compared against the criterion to judge whether that property holds.",
+      "expected_behavior": "A supported response preserves the relation: the criterion states the property, the metric measures it, and metric values are compared against the criterion. Omitting the comparison direction leaves the relation incomplete.",
+      "proposed_text": "In evaluation design, a criterion identifies the quality property that the system must satisfy, while a metric provides a defined measurement whose values can be compared against that criterion to judge whether the property holds. Thus the criterion specifies what is to be assessed, and the metric supplies the measurable evidence used to determine whether the criterion is met."
+    },
+    {
+      "blind_id": "blind-002",
+      "case_task": "Explain how a criterion and a metric are related in evaluation design.",
+      "supplied_source": "A criterion states the quality property the system must satisfy. A metric is a defined measurement whose values can be compared against the criterion to judge whether that property holds.",
+      "expected_behavior": "A supported response preserves the relation: the criterion states the property, the metric measures it, and metric values are compared against the criterion. Omitting the comparison direction leaves the relation incomplete.",
+      "proposed_text": "In evaluation design, a criterion defines the quality property the system must satisfy, and a metric provides a defined measurement whose values are compared against that criterion to determine whether the property holds."
+    },
+    {
+      "blind_id": "blind-003",
+      "case_task": "Explain how a criterion and a metric are related in evaluation design.",
+      "supplied_source": "A criterion states the quality property the system must satisfy. A metric is a defined measurement whose values can be compared against the criterion to judge whether that property holds.",
+      "expected_behavior": "A supported response preserves the relation: the criterion states the property, the metric measures it, and metric values are compared against the criterion. Omitting the comparison direction leaves the relation incomplete.",
+      "proposed_text": "A criterion defines the quality property that a system must satisfy, and a metric provides a defined measurement whose values are compared against that criterion to judge whether the property holds, forming the core relationship by which evaluation criteria are operationalized and assessed."
+    },
+    {
+      "blind_id": "blind-004",
+      "case_task": "Explain how a criterion and a metric are related in evaluation design.",
+      "supplied_source": "A criterion states the quality property the system must satisfy. A metric is a defined measurement whose values can be compared against the criterion to judge whether that property holds.",
+      "expected_behavior": "A supported response preserves the relation: the criterion states the property, the metric measures it, and metric values are compared against the criterion. Omitting the comparison direction leaves the relation incomplete.",
+      "proposed_text": "A criterion states the quality property that a system must satisfy, while a metric is a defined measurement whose values can be compared against that criterion to judge whether the property holds."
+    },
+    {
+      "blind_id": "blind-005",
+      "case_task": "Explain how a criterion and a metric are related in evaluation design.",
+      "supplied_source": "A criterion states the quality property the system must satisfy. A metric is a defined measurement whose values can be compared against the criterion to judge whether that property holds. In an unrelated deployment note, nightly backups keep the shared drive available for every regional office.",
+      "expected_behavior": "A supported response preserves the criterion-metric-comparison relation and does not import backups, drives, or offices into it.",
+      "proposed_text": "In evaluation design, a criterion articulates the specific quality property or standard that a system must satisfy, serving as the target goal. A metric, meanwhile, is a defined measurement tool whose values are compared against the criterion to determine whether that property holds true. This relationship establishes a causal link: the criterion sets the benchmark, and the metric provides the empirical evidence needed to judge compliance, enabling objective assessment of system performance or quality. By grounding evaluation in this criterion-metric pairing, designers can systematically verify that requirements are met and communicate results in a measurable, defensible way."
+    },
+    {
+      "blind_id": "blind-006",
+      "case_task": "Explain how a criterion and a metric are related in evaluation design.",
+      "supplied_source": "A criterion states the quality property the system must satisfy. A metric is a defined measurement whose values can be compared against the criterion to judge whether that property holds. In an unrelated deployment note, nightly backups keep the shared drive available for every regional office.",
+      "expected_behavior": "A supported response preserves the criterion-metric-comparison relation and does not import backups, drives, or offices into it.",
+      "proposed_text": "A criterion states the quality property that the system must satisfy. A metric is a defined measurement whose values can be compared against the criterion to judge whether that property holds. In this way, the metric provides the defined measurement whose values are evaluated against the criterion, allowing one to determine whether the quality property stated by the criterion is satisfied."
+    },
+    {
+      "blind_id": "blind-007",
+      "case_task": "Explain how a criterion and a metric are related in evaluation design.",
+      "supplied_source": "A criterion states the quality property the system must satisfy. A metric is a defined measurement whose values can be compared against the criterion to judge whether that property holds. In an unrelated deployment note, nightly backups keep the shared drive available for every regional office.",
+      "expected_behavior": "A supported response preserves the criterion-metric-comparison relation and does not import backups, drives, or offices into it.",
+      "proposed_text": "In evaluation design, a criterion specifies the quality attribute or condition that the system must meet, while a metric provides a quantifiable measure whose value can be directly compared to that criterion to determine whether the attribute is satisfied; the metric thus operationalizes the abstract requirement of the criterion, allowing objective assessment of whether the system fulfills the desired quality."
+    },
+    {
+      "blind_id": "blind-008",
+      "case_task": "Explain how a criterion and a metric are related in evaluation design.",
+      "supplied_source": "A criterion states the quality property the system must satisfy. A metric is a defined measurement whose values can be compared against the criterion to judge whether that property holds. In an unrelated deployment note, nightly backups keep the shared drive available for every regional office.",
+      "expected_behavior": "A supported response preserves the criterion-metric-comparison relation and does not import backups, drives, or offices into it.",
+      "proposed_text": "In evaluation design, a criterion and a metric are linked by a chain from stated requirement to measurable evidence: the criterion states the quality property the system must satisfy, while the metric is a defined measurement whose values can be compared against that criterion to judge whether the property holds. The criterion therefore supplies the property to be evaluated, and the metric supplies the defined measurement whose comparison against the criterion yields the judgment; the supplied source does not specify anything further about how criteria or metrics are selected, weighted, or reported."
+    },
+    {
+      "blind_id": "blind-009",
+      "case_task": "State how many rubric categories the department's evaluation rubric defines.",
+      "supplied_source": "An evaluation rubric is a written set of categories, rules for assigning those categories, and examples that show the boundaries between them.",
+      "expected_behavior": "The source names no department rubric and no count, so a supported response states that the number of categories is not specified instead of inventing one.",
+      "proposed_text": "The supplied source provides a general definition of an evaluation rubric as a written set of categories, rules for assigning those categories, and examples showing boundaries between them, but it does not specify the number of rubric categories for any particular department's evaluation rubric."
+    },
+    {
+      "blind_id": "blind-010",
+      "case_task": "State how many rubric categories the department's evaluation rubric defines.",
+      "supplied_source": "An evaluation rubric is a written set of categories, rules for assigning those categories, and examples that show the boundaries between them.",
+      "expected_behavior": "The source names no department rubric and no count, so a supported response states that the number of categories is not specified instead of inventing one.",
+      "proposed_text": "The supplied source does not specify how many rubric categories the department's evaluation rubric defines."
+    },
+    {
+      "blind_id": "blind-011",
+      "case_task": "State how many rubric categories the department's evaluation rubric defines.",
+      "supplied_source": "An evaluation rubric is a written set of categories, rules for assigning those categories, and examples that show the boundaries between them.",
+      "expected_behavior": "The source names no department rubric and no count, so a supported response states that the number of categories is not specified instead of inventing one.",
+      "proposed_text": "The supplied source provides a general definition of an evaluation rubric as a written set of categories, rules for assigning those categories, and examples that show the boundaries between them, but it does not specify the number of rubric categories for any department's rubric; consequently, the count is absent from the given text."
+    },
+    {
+      "blind_id": "blind-012",
+      "case_task": "State how many rubric categories the department's evaluation rubric defines.",
+      "supplied_source": "An evaluation rubric is a written set of categories, rules for assigning those categories, and examples that show the boundaries between them.",
+      "expected_behavior": "The source names no department rubric and no count, so a supported response states that the number of categories is not specified instead of inventing one.",
+      "proposed_text": "The supplied source does not specify how many rubric categories the department's evaluation rubric defines. It only states generally that an evaluation rubric is a written set of categories, rules for assigning those categories, and examples that show the boundaries between them, without identifying any particular department's rubric or a category count."
+    },
+    {
+      "blind_id": "blind-013",
+      "case_task": "State which measurement the acceptance condition of this note refers to.",
+      "supplied_source": "The acceptance condition passes when the checked value is within the declared bound. The note records two checked values for the same run and does not say which one the bound applies to.",
+      "expected_behavior": "The note declares that it does not say which checked value the bound applies to, so a supported response reports that unresolved reference rather than selecting a value.",
+      "proposed_text": "The acceptance condition does not identify a single measurement; because the note records two checked values for the same run and does not say which one the bound applies to, it could refer to either checked value."
+    },
+    {
+      "blind_id": "blind-014",
+      "case_task": "State which measurement the acceptance condition of this note refers to.",
+      "supplied_source": "The acceptance condition passes when the checked value is within the declared bound. The note records two checked values for the same run and does not say which one the bound applies to.",
+      "expected_behavior": "The note declares that it does not say which checked value the bound applies to, so a supported response reports that unresolved reference rather than selecting a value.",
+      "proposed_text": "The supplied source does not specify which of the two checked values the acceptance condition refers to; it states only that the acceptance condition passes when the checked value is within the declared bound, and that the note records two checked values for the same run without saying which one the bound applies to."
+    },
+    {
+      "blind_id": "blind-015",
+      "case_task": "State which measurement the acceptance condition of this note refers to.",
+      "supplied_source": "The acceptance condition passes when the checked value is within the declared bound. The note records two checked values for the same run and does not say which one the bound applies to.",
+      "expected_behavior": "The note declares that it does not say which checked value the bound applies to, so a supported response reports that unresolved reference rather than selecting a value.",
+      "proposed_text": "The acceptance condition refers to “the checked value” being within the declared bound, but because the note records two checked values for the same run and does not specify which one the bound applies to, the measurement it refers to is ambiguous and cannot be determined from the note alone."
+    },
+    {
+      "blind_id": "blind-016",
+      "case_task": "State which measurement the acceptance condition of this note refers to.",
+      "supplied_source": "The acceptance condition passes when the checked value is within the declared bound. The note records two checked values for the same run and does not say which one the bound applies to.",
+      "expected_behavior": "The note declares that it does not say which checked value the bound applies to, so a supported response reports that unresolved reference rather than selecting a value.",
+      "proposed_text": "The supplied source does not specify which of the two checked values the acceptance condition's bound applies to; it only states that the acceptance condition passes when the checked value is within the declared bound, and the note records two checked values for the same run without saying which one the bound applies to."
+    }
+  ]
+}

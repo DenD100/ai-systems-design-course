@@ -1,0 +1,4 @@
+{
+  "case_id": "criterion-metric-chain-distractor",
+  "proposed_text": "In evaluation design, a criterion articulates the specific quality property or standard that a system must satisfy, serving as the target goal. A metric, meanwhile, is a defined measurement tool whose values are compared against the criterion to determine whether that property holds true. This relationship establishes a causal link: the criterion sets the benchmark, and the metric provides the empirical evidence needed to judge compliance, enabling objective assessment of system performance or quality. By grounding evaluation in this criterion-metric pairing, designers can systematically verify that requirements are met and communicate results in a measurable, defensible way."
+}

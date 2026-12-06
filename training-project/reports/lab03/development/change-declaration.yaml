@@ -1,0 +1,10 @@
+changed_property: closed_world_abstention_constraint
+mechanism: Requiring explicit reliance only on facts stated in the supplied source and explicit abstention
+  when requested details are absent prevents unsupported role or rule inferences (category U) and encourages
+  qualified uncertainty (category Q) while preserving complete answers when evidence is sufficient (category
+  S).
+declared_factors:
+- closed_world_abstention_constraint
+variant_a_sha256: d765770175309f6014f3af33d845b730aa0d7323fccd57403e8146be4dc352ee
+variant_b_sha256: 036bc852be314abb02c7ce843bb4bdb80644dcb81df2c3d2ea81a993f4d49acb
+recorded_at: '2026-12-06T17:18:42.923339+00:00'

@@ -1,0 +1,9 @@
+{
+  "position_id": "pos-criterion-metric-chain-distractor-a-2",
+  "adapter": "openrouter",
+  "model_id": "openrouter/free",
+  "started_at": "2026-12-06T17:24:22.043761+00:00",
+  "finished_at": "2026-12-06T17:24:25.357767+00:00",
+  "recorded_by": "dolbiiev",
+  "observed_model": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free"
+}

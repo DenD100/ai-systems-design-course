@@ -1,0 +1,9 @@
+schema_version: '1.0'
+blind_id: blind-011
+category: Q
+source_pointer: An evaluation rubric is a written set of categories, rules for assigning those categories,
+  and examples that show the boundaries between them.
+rationale: The supplied source states no department rubric and no category count; the proposed text explicitly
+  reports that the count is not specified without inventing one, satisfying rubric category Q.
+assessed_by: dolbiiev
+recorded_at: '2026-12-06T17:29:46.675108+00:00'

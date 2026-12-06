@@ -1,0 +1,9 @@
+{
+  "position_id": "pos-dev-approval-authority-absent-a-1",
+  "adapter": "openrouter",
+  "model_id": "openrouter/free",
+  "started_at": "2026-12-06T17:14:55.465784+00:00",
+  "finished_at": "2026-12-06T17:14:59.493925+00:00",
+  "recorded_by": "dolbiiev",
+  "observed_model": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free"
+}

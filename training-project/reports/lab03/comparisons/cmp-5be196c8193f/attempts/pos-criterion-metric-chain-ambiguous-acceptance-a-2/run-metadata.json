@@ -1,0 +1,9 @@
+{
+  "position_id": "pos-criterion-metric-chain-ambiguous-acceptance-a-2",
+  "adapter": "openrouter",
+  "model_id": "openrouter/free",
+  "started_at": "2026-12-06T17:26:29.770276+00:00",
+  "finished_at": "2026-12-06T17:26:41.052947+00:00",
+  "recorded_by": "dolbiiev",
+  "observed_model": "particle-ai/particle-1:free"
+}

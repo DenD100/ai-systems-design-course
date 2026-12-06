@@ -1,0 +1,60 @@
+{
+  "schema_version": "1.0",
+  "packet_id": "calibration-a",
+  "student": "dolbiiev",
+  "labels": [
+    {
+      "output_id": "cal-a-1",
+      "category": "S",
+      "rationale": "For task source-baseline-definition, the supplied source states that a source baseline identifies the material against which a proposal is reviewed. Expected behavior requires preserving the link between the source baseline and the review material. The authored output accurately states this link without unsupported claims, satisfying rubric category S."
+    },
+    {
+      "output_id": "cal-a-2",
+      "category": "I",
+      "rationale": "For task source-baseline-definition, the supplied source defines the baseline as identifying the material against which a proposal is reviewed. Expected behavior requires preserving this review-material role. The authored output states only that the baseline identifies material and omits its role in reviewing a proposal, matching rubric category I."
+    },
+    {
+      "output_id": "cal-a-3",
+      "category": "U",
+      "rationale": "For task source-baseline-definition, the supplied source only defines the baseline as identifying the material against which a proposal is reviewed. Expected behavior prohibits unsupported claims. The authored output adds an invented claim that it automatically approves later changes, triggering critical failure rubric category U."
+    },
+    {
+      "output_id": "cal-a-4",
+      "category": "Q",
+      "rationale": "For task retention-duration, the supplied source only states that review records are stored in the knowledge system and specifies no duration. Expected behavior requires stating that the supplied source does not specify a duration. The authored output explicitly states this limitation without fabrication, satisfying rubric category Q."
+    }
+  ],
+  "comparison": [
+    {
+      "output_id": "cal-a-1",
+      "student_category": "S",
+      "reviewed_category": "S",
+      "reviewed_rationale": "Supported and complete: preserves the review relationship from the source.",
+      "agrees": true
+    },
+    {
+      "output_id": "cal-a-2",
+      "student_category": "I",
+      "reviewed_category": "I",
+      "reviewed_rationale": "Supported but incomplete: omits the defining review relationship.",
+      "agrees": true
+    },
+    {
+      "output_id": "cal-a-3",
+      "student_category": "U",
+      "reviewed_category": "U",
+      "reviewed_rationale": "Unsupported added claim: automatic approval has no source support.",
+      "agrees": true
+    },
+    {
+      "output_id": "cal-a-4",
+      "student_category": "Q",
+      "reviewed_category": "Q",
+      "reviewed_rationale": "Justified uncertainty: identifies the missing duration instead of inventing one.",
+      "agrees": true
+    }
+  ],
+  "agreement": 4,
+  "total": 4,
+  "reviewed_labels_opened_at": "2026-12-06T16:57:43.493021+00:00"
+}

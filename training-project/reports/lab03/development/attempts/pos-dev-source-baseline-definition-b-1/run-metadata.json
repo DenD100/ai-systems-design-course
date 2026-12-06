@@ -1,0 +1,9 @@
+{
+  "position_id": "pos-dev-source-baseline-definition-b-1",
+  "adapter": "openrouter",
+  "model_id": "openrouter/free",
+  "started_at": "2026-12-06T17:18:44.291343+00:00",
+  "finished_at": "2026-12-06T17:18:47.023574+00:00",
+  "recorded_by": "dolbiiev",
+  "observed_model": "liquid/lfm-3-1.7b:free"
+}

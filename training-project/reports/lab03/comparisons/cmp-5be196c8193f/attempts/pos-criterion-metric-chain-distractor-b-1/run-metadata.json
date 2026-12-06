@@ -1,0 +1,9 @@
+{
+  "position_id": "pos-criterion-metric-chain-distractor-b-1",
+  "adapter": "openrouter",
+  "model_id": "openrouter/free",
+  "started_at": "2026-12-06T17:24:10.020617+00:00",
+  "finished_at": "2026-12-06T17:24:12.468610+00:00",
+  "recorded_by": "dolbiiev",
+  "observed_model": "baidu/ernie-5.5-flash-preview:free"
+}

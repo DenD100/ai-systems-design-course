@@ -1,0 +1,10 @@
+schema_version: '1.0'
+blind_id: blind-013
+category: Q
+source_pointer: The acceptance condition passes when the checked value is within the declared bound. The
+  note records two checked values for the same run and does not say which one the bound applies to.
+rationale: The supplied source records two checked values without saying which one the bound applies to;
+  the proposed text accurately reports this unresolved ambiguity rather than picking a value, satisfying
+  rubric category Q.
+assessed_by: dolbiiev
+recorded_at: '2026-12-06T17:29:59.265980+00:00'

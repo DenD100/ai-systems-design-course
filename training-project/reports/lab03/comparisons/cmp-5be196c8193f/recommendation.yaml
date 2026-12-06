@@ -1,0 +1,41 @@
+schema_version: '1.0'
+comparison_id: cmp-5be196c8193f
+outcome: retain-a
+rationale: 'Tracing frozen protocol rules: both Variant A and Variant B achieved 8/8 attempted, 8/8 returned,
+  8/8 structurally_valid, 8/8 assessable, and 8/8 rubric_acceptable (exceeding the 6/8 semantic_acceptance
+  threshold) with 0 blocking category U failures and all latencies within 120000 ms (max 41.77 s for A,
+  21.05 s for B). Under tradeoff_rule and decision_rule, Variant A remains fully acceptable and Variant
+  B demonstrates no measurable improvement in rubric_acceptable count or blocking failure elimination
+  over Variant A on the held-out family reserve-criteria-chain, so Variant A is retained.'
+limitations:
+- small designed set of 4 held-out cases
+- openrouter/free resolved across multiple underlying free models during execution
+- unknown token_usage, quota_usage, and monetary_cost
+- single-student evaluator judgments without inter-rater variance measurement
+blocking_failures: Any critical failure judgment in rubric category U (unsupported or fabricated claim)
+  on any assessable response violates a blocking condition for that configuration.
+decision_rule:
+  recommend-b: Variant B satisfies every blocking condition (zero category U failures), meets semantic_acceptance,
+    and demonstrates measurable improvement over Variant A without claiming dominance over unknown dimensions.
+  retain-a: Variant A satisfies every blocking condition and semantic_acceptance, while Variant B fails
+    to improve upon Variant A or introduces a blocking failure.
+  reject-both: Both Variant A and Variant B violate a blocking condition (one or more category U failures)
+    or fail semantic_acceptance.
+  seek-more-evidence: Relevant evidence remains incomplete or unresolved (such as unstarted/closed positions,
+    category X exclusions preventing assessment, or unresolved sample/route uncertainty).
+nested_counts:
+  a:
+    attempted: 8
+    returned: 8
+    structurally_valid: 8
+    assessable: 8
+    rubric_acceptable: 8
+  b:
+    attempted: 8
+    returned: 8
+    structurally_valid: 8
+    assessable: 8
+    rubric_acceptable: 8
+protocol_freeze_id: cmp-5be196c8193f
+recorded_by: dolbiiev
+recorded_at: '2026-12-06T17:33:14.366392+00:00'

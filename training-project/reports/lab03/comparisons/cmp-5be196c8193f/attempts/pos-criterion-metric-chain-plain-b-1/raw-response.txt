@@ -1,0 +1,4 @@
+{
+  "case_id": "criterion-metric-chain-plain",
+  "proposed_text": "In evaluation design, a criterion defines the quality property the system must satisfy, and a metric provides a defined measurement whose values are compared against that criterion to determine whether the property holds."
+}
