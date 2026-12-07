@@ -1,0 +1,5 @@
+{
+  "stdout": "{\"conversation_id\":\"0fb90f58-44fd-4a23-9d82-7a406493a01f\",\"status\":\"SUCCESS\",\"response\":\"{\\\"operation\\\": \\\"model-backed prerequisite-explanation operation\\\", \\\"arguments\\\": {}}\\n\",\"duration_seconds\":3.1701608,\"num_turns\":1,\"usage\":{\"input_tokens\":10477,\"output_tokens\":252,\"thinking_tokens\":235,\"cache_read_tokens\":0,\"total_tokens\":10729}}\n",
+  "stderr": "",
+  "returncode": 0
+}
